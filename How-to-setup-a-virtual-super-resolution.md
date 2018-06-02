@@ -1,4 +1,4 @@
-On the multiplayer beta, resizing windows smaller than 1280x720 seems to completely glitch out (Unless you install  [https://www.nexusmods.com/stardewvalley/mods/2266](Window Resize) mod). On a 1920x1080 monitor like mine, this means the
+On the multiplayer beta, resizing windows smaller than 1280x720 seems to completely glitch out (Unless you install https://www.nexusmods.com/stardewvalley/mods/2266 (Window Resize mod)). On a 1920x1080 monitor like mine, this means the
 windows won’t fit on the screen without overlapping. A workaround is to
 use a fake higher resolution scaled down. Most applications may look
 slightly blurry, but Stardew Valley looks sharp once you have set zoom in-game correctly
