@@ -1,3 +1,5 @@
+![7 players](https://dl.dropboxusercontent.com/s/mepnswy7kdnucvi/setup.jpg)
+
 ## Setting up the instances
 - Plug in all keyboards, mice and gamepads. You will need 1 mouse for every 1 keyboard
 - Go to the `Stardew Valley` folder and launch as many shortcuts as you need. 
