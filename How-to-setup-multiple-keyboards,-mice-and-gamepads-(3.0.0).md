@@ -1,4 +1,5 @@
 ![7 players](https://dl.dropboxusercontent.com/s/mepnswy7kdnucvi/setup.jpg)
+_^ 3 keyboard+mice, and 4 gamepads_
 
 ## Setting up the instances
 - Plug in all keyboards, mice and gamepads. You will need 1 mouse for every 1 keyboard
@@ -9,6 +10,7 @@ E.g. if you had 3 keyboards, 3 mice and 2 gamepads you would launch shortcuts `K
 ![Split Screen menu](https://dl.dropboxusercontent.com/s/t20kzwq8z4mtboz/SplitScreenMenu.PNG)
 - Resize all of the windows in any shape you like. Click on `Toggle borders` with any mouse to toggle the window borders
 ![No borders](https://dl.dropboxusercontent.com/s/pc23dcicway30m7/seamless.png)
+_^ 3 Instances_
 
 ## Setting up multiple keyboards/mice/gamepads
 (After opening the split screen menu by pressing N)
@@ -23,7 +25,7 @@ Each instance should now be controllable by a different mouse-keyboard pair or a
 If you setup the attachments incorrectly, you can click unattach keyboard/mouse then attach another
 
 ## How to quit the game
-Simply exit the game through the menu as you usually would
+Simply exit the game through the menu as you usually would. Remember that if the instance that hosted the game quits, everyone will be disconnected.
 
 ## Tips
 - If you accidentally focus a window (e.g. alt+tab into a window), you can press Windows+B, then tap the Windows key twice (to open and close start menu). This will unfocus all windows
