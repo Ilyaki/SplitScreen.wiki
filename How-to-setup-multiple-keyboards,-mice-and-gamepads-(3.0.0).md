@@ -19,7 +19,7 @@ _^ 3 Instances_
     - (Note that instances with an attached keyboard can only be controlled by said keyboard)
 - For each instance where gamepad player index is NONE, **AND** the message under menu says _“Warning! This instance cannot lock mouse”_:
     - Attach a mouse by using it to click on the “attach mouse” button
-- Lastky, for the instance with _“This instance can lock the mouse”_ message, click on the attach mouse button with its mouse to attach. This is a special case as it will lock the Operating System mouse to the top left corner of your screen, meaning you cannot move it between windows (may be invisible)
+- Lastly, for the instance with _“This instance can lock the mouse”_ message, click on the attach mouse button with its mouse to attach. This is a special case as it will lock the Operating System mouse to the top left corner of your screen, meaning you cannot move it between windows (may be invisible)
 
 Each instance should now be controllable by a different mouse-keyboard pair or a gamepad. The mouse pointer of each window cannot move out of its bounds.
 If you setup the attachments incorrectly, you can click unattach keyboard/mouse then attach another
